@@ -1,5 +1,5 @@
 // Online immer die neueste Version, offline die zuletzt geladene
-const C = 'saxophon', D = ['./', 'manifest.webmanifest', 'icon-192.png'];
+const C = 'saxophon', D = ['./', 'manifest.webmanifest', 'icon-192.png?v=2'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(D))); });
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {
